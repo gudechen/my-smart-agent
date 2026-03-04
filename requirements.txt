@@ -11,3 +11,5 @@ streamlit
 crewai
 langchain-openai
 markitdown[all]
+pandas
+litellm
